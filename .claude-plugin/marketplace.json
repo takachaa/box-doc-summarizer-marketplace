@@ -1,0 +1,22 @@
+{
+  "name": "box-doc-summarizer-marketplace",
+  "owner": {
+    "name": "takachaa"
+  },
+  "metadata": {
+    "description": "Box文書要約デモプラグインを配布するClaude Codeマーケットプレイス。",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "box-doc-summarizer",
+      "source": "./plugins/box-doc-summarizer",
+      "description": "Boxに保存された文書を要約するデモプラグイン。コマンド(2)・スキル(2)・Boxコネクタ(1)・エージェント(2)を役割分担して含み、プラグインの各構成要素がどう連携するかを学ぶ見本として使えます。",
+      "version": "0.2.0",
+      "author": {
+        "name": "takachaa"
+      },
+      "keywords": ["box", "summary", "demo", "document", "cowork"]
+    }
+  ]
+}
